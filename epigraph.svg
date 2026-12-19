@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">
+  <rect x="0" y="0" width="1200" height="150" rx="20" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="240" y="98" font-size="64" fill="#1E293B" font-weight="800">“</text>
+  <text x="960" y="98" font-size="64" fill="#1E293B" font-weight="800" text-anchor="end">”</text>
+  <text x="600" y="76" text-anchor="middle" font-size="27" font-style="italic" fill="#CBD5E1">First, solve the problem. Then, write the code.</text>
+  <text x="600" y="114" text-anchor="middle" font-size="17" fill="#64748B">— John Johnson</text>
+</svg>

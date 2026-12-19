@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">
+  <defs>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="20" width="1160" height="340" rx="20" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="60" y="66" font-size="13" font-weight="700" letter-spacing="3" fill="#22D3EE">DEVELOPER ID</text>
+
+  <!-- avatar -->
+  <circle cx="120" cy="152" r="52" fill="url(#acc)"/>
+  <text x="120" y="167" text-anchor="middle" font-size="42" font-weight="800" fill="#0B1220">HL</text>
+
+  <!-- identity -->
+  <text x="210" y="122" font-size="34" font-weight="800" fill="#F8FAFC">Harshad Ladva</text>
+  <text x="210" y="156" font-size="19" fill="#94A3B8">Lead Fullstack Software Engineer · AI/LLM</text>
+
+  <rect x="210" y="178" width="92" height="30" rx="15" fill="#16233F" stroke="#24304A"/>
+  <text x="256" y="198" text-anchor="middle" font-size="14" fill="#CBD5E1">Surat, IN</text>
+  <rect x="314" y="178" width="72" height="30" rx="15" fill="#16233F" stroke="#24304A"/>
+  <text x="350" y="198" text-anchor="middle" font-size="14" fill="#CBD5E1">8+ yrs</text>
+  <rect x="398" y="178" width="92" height="30" rx="15" fill="#16233F" stroke="#24304A"/>
+  <text x="444" y="198" text-anchor="middle" font-size="14" fill="#CBD5E1">ByteLynx</text>
+
+  <line x1="640" y1="60" x2="640" y2="320" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- now building -->
+  <text x="680" y="82" font-size="13" font-weight="700" letter-spacing="3" fill="#C084FC">NOW BUILDING</text>
+  <circle cx="668" cy="118" r="4" fill="#22D3EE"/>
+  <text x="684" y="124" font-size="18" fill="#CBD5E1">3D Garage Studio — garage design + live BOM</text>
+  <circle cx="668" cy="158" r="4" fill="#818CF8"/>
+  <text x="684" y="164" font-size="18" fill="#CBD5E1">EventVerse — 3D event venue platform</text>
+  <circle cx="668" cy="198" r="4" fill="#C084FC"/>
+  <text x="684" y="204" font-size="18" fill="#CBD5E1">Ganeshiv — live 3D ecommerce flagship</text>
+  <circle cx="668" cy="238" r="4" fill="#F472B6"/>
+  <text x="684" y="244" font-size="18" fill="#CBD5E1">Production RAG systems &amp; AI agents</text>
+
+  <text x="600" y="336" text-anchor="middle" font-size="16" fill="#64748B">Ask me about — Next.js · NestJS · FastAPI · LangGraph · Postgres</text>
+</svg>
